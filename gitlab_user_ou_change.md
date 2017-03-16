@@ -1,4 +1,4 @@
-Welcome to the gitlab_utils wiki!
+```
 #!/usr/bin/python2
 #-*- coding: UTF-8 -*-
 import sys
@@ -60,3 +60,4 @@ for input_user in args.users:
                         modify_api_request = requests.put(gitlab_server_url+"/api/v3/users/%s"%gl_user['id'],data=modify_user_info, headers=header)
                         print modify_api_request
                         print modify_api_request.text
+```
