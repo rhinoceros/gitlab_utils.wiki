@@ -1,3 +1,5 @@
+reference: https://github.com/KefRisen/gitlab_ad_sync/blob/master/adsync.py
+
 ```
 #!/usr/bin/python2
 #-*- coding: UTF-8 -*-
